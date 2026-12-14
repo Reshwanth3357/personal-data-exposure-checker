@@ -21,7 +21,10 @@ Instead of merely scanning static text PrivGuard evaluates every draft post agai
 * Past Exposed Clues Cross Post Correlation detecting when a new post combines dangerously with earlier public posts eg previously exposed city plus new travel or empty home update
 * The Remembered Allowlist suppressing repeat alerts on intentionally shared public details while still tracking cumulative exposure
 
-  [ User Drafts Post ]
+ ## Flowchart
+
+```text
+[ User Drafts Post ]
         |
         v
 [ Clicks "Publish Post" ]
@@ -53,6 +56,7 @@ Instead of merely scanning static text PrivGuard evaluates every draft post agai
                                                v
                                   [ Update Session State ]
                                  (Timeline + Exposure Meter)
+
 
 ## System Architecture
 
